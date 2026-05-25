@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────
+# Text2SQL Multi-Agent System — Requirements
+# Python >= 3.11  |  LLM Provider: Vertex AI
+# ─────────────────────────────────────────────
+
+# --- Web framework & server ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+gunicorn>=22.0.0
+
+# --- Data validation & settings ---
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+
+# --- Database ---
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.2.0          # Redshift / PostgreSQL driver
+
+# --- HTTP client ---
+httpx>=0.27.0
+
+# --- Vertex AI (replaces Anthropic / Defog) ---
+google-cloud-aiplatform>=1.60.0  # Vertex AI SDK (includes generative models)
+google-auth>=2.30.0              # GCP authentication
+google-auth-httplib2>=0.2.0      # httplib2 transport for google-auth
+
+# --- Dev / Testing ---
+pytest>=8.2.0

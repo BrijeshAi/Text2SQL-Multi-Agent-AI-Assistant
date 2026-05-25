@@ -1,0 +1,29 @@
+[
+  {
+    "question": "How many users own a car and have pets in California?",
+    "answer": "There are 12,481 users in California who own a car and have pets.",
+    "sql": "SELECT COUNT(*) AS user_count FROM population_profiles WHERE owns_vehicle = true AND owns_pet = true AND state = 'CA';",
+    "metadata": {
+      "saved_by": "seed_data",
+      "source": "sql"
+    }
+  },
+  {
+    "question": "What is the total revenue for premium plans in Texas?",
+    "answer": "The total revenue from premium plan purchases in Texas is $48,320.50.",
+    "sql": "SELECT SUM(cp.revenue) FROM campaign_purchases cp JOIN population_profiles pp ON cp.customer_id = pp.customer_id WHERE pp.state = 'TX' AND cp.plan_tier = 'premium';",
+    "metadata": {
+      "saved_by": "seed_data",
+      "source": "sql"
+    }
+  },
+  {
+    "question": "How many users aged 25-34 have a household income above 100k?",
+    "answer": "There are 3,214 users aged 25-34 with a household income above $100k.",
+    "sql": "SELECT COUNT(*) FROM population_profiles WHERE age_group = '25-34' AND household_income_band IN ('100k-150k','150k+');",
+    "metadata": {
+      "saved_by": "seed_data",
+      "source": "sql"
+    }
+  }
+]

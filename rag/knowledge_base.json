@@ -1,0 +1,19 @@
+[
+  {
+    "question": "How many customers purchased a premium plan last month?",
+    "answer": "534 customers purchased a premium plan last month.",
+    "metadata": {
+      "source": "canonical_faq",
+      "category": "purchase_metrics"
+    }
+  },
+  {
+    "question": "What was the total revenue in Q2 2024?",
+    "answer": "The total revenue in Q2 2024 was $1,284,500.75.",
+    "metadata": {
+      "source": "canonical_faq",
+      "category": "revenue"
+    }
+  }
+]
+
